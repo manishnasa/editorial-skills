@@ -18,13 +18,13 @@ None of them depend on a particular voice, product or setup. Give them your text
 
 ## Install
 
-**claude.ai (also syncs to Claude Code and mobile):** zip a skill and upload it under Settings > Capabilities > Skills.
-
-    python scripts/zip_skill.py kit-crisp      # writes dist/kit-crisp.zip
-
-**Claude Code only:** link or copy the folder into `~/.claude/skills/`:
+**Claude Code:** link the folder into `~/.claude/skills/`. Edits here are live in your next session.
 
     ln -s "$PWD/kit-crisp" ~/.claude/skills/kit-crisp
+
+**claude.ai (web and mobile):** zip a skill and upload it under Settings > Capabilities > Skills. claude.ai also syncs uploaded skills into Claude Code, as `anthropic-skills:<name>`, so if you've linked a skill too you'll see both; the linked one is always current, and the uploaded one is as of your last upload.
+
+    python scripts/zip_skill.py kit-crisp      # writes dist/kit-crisp.zip
 
 **Claude API:** upload the same zip with `scripts/skill_uploader.py` (needs `ANTHROPIC_API_KEY` in a `.env` here, plus `pip install anthropic python-dotenv`):
 
