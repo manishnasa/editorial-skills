@@ -16,6 +16,10 @@ None of them depend on a particular voice, product or setup. Give them your text
 - **[edit-reader-review](edit-reader-review/SKILL.md)**: give it a draft and one line on who it's for. Three readers built from that line (as described, the same reader on a bad day, and a peer somewhere else) read it once and say in plain words where they disagreed, got bored, stopped believing or felt talked down to. On request it then revises the draft against what they said.
 - **[edit-point-and-fluff](edit-point-and-fluff/SKILL.md)**: goes section by section, works out what each one is for, and cuts or moves whatever doesn't serve that point: run-ups, restatements, detours, empty sign-offs.
 
+**Creative (`creative-`)**: for stories, not drafts.
+
+- **[creative-logline](creative-logline/SKILL.md)**: writes, reviews, improves and ranks loglines, the one-sentence pitch for a film, show or novel, using the tests from Blake Snyder's *Save the Cat!* (irony, a picture, audience and cost, a title) plus a hero, an opponent and a goal. It says honestly whether the line would sell the story cold, and whether the story sells on its premise or its execution. Worked examples are in [examples.md](creative-logline/references/examples.md).
+
 ## Install
 
 **Claude Code:** link the folder into `~/.claude/skills/`. Edits here are live in your next session.
