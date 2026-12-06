@@ -1,6 +1,6 @@
 ---
-name: kit-edit-point-and-fluff
-description: Cut the fluff from a draft, section by section. Each section gets its one point named, and every sentence is either on the way to that point, a detour that says why it is there, or cut; read as the bored reader on a phone, given as a one-line description of who the piece is for. Asks what each sentence is for, not how a reader reacts (that is kit-edit-reader-review). Triggers on "point and fluff", "cut the fluff", "what is each sentence for", "trim this draft", "every sentence earns its place", "too much fluff".
+name: edit-point-and-fluff
+description: Cut the fluff from a draft, section by section. Each section gets its one point named, and every sentence is either on the way to that point, a detour that says why it is there, or cut; read as the bored reader on a phone, given as a one-line description of who the piece is for. Asks what each sentence is for, not how a reader reacts (that is edit-reader-review). Triggers on "point and fluff", "cut the fluff", "what is each sentence for", "trim this draft", "every sentence earns its place", "too much fluff".
 ---
 
 # Point and fluff
@@ -37,4 +37,4 @@ Write the whole revised draft. Then reply in plain markdown, without the draft:
 
 ## Test mode
 
-If the request starts with `--test <name>`, the input is `fixtures/<name>.md` in this skill's folder. Its frontmatter holds `reader:` and optionally `also_for:` and `outline:`; the body is the draft. Never edit the fixture. Write everything only to `<scratchpad>/kit-edit-point-and-fluff/` (the session's scratchpad directory): the revised draft to `<name>-revised.md`, the reply to `<name>-reply.md`. If those files exist from an earlier run, overwrite them. End by adding a line to this skill's `RUNS.md`: the date, the fixture, what happened; the verdict is left blank for the author.
+If the request starts with `--test <name>`, the input is `fixtures/<name>.md` in this skill's folder. Its frontmatter holds `reader:` and optionally `also_for:` and `outline:`; the body is the draft. Never edit the fixture. Write everything only to `<scratchpad>/edit-point-and-fluff/` (the session's scratchpad directory): the revised draft to `<name>-revised.md`, the reply to `<name>-reply.md`. If those files exist from an earlier run, overwrite them. End by adding a line to this skill's `RUNS.md`: the date, the fixture, what happened; the verdict is left blank for the author.

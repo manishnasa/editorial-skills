@@ -1,6 +1,6 @@
 ---
-name: kit-edit-reader-review
-description: Reading review of a draft. Three readers, built from a one-line description of who the piece is for, read it once as themselves and say in plain words what happened to them; optionally the draft is then revised once against what they said. Asks how a reader reacts, not what each sentence is for (that is kit-edit-point-and-fluff). Triggers on "reader review", "reading review", "how would a reader react", "read this as", "what would my reader think", "reader reactions".
+name: edit-reader-review
+description: Reading review of a draft. Three readers, built from a one-line description of who the piece is for, read it once as themselves and say in plain words what happened to them; optionally the draft is then revised once against what they said. Asks how a reader reacts, not what each sentence is for (that is edit-point-and-fluff). Triggers on "reader review", "reading review", "how would a reader react", "read this as", "what would my reader think", "reader reactions".
 ---
 
 # Reader review
@@ -51,4 +51,4 @@ Write the whole revised draft. Then a plain decision list covering every reader'
 
 ## Test mode
 
-If the request starts with `--test <name>`, the input is `fixtures/<name>.md` in this skill's folder. Its frontmatter holds `reader:` and optionally `also_for:` and `outline:`; the body is the draft. Run the review and the revision both, with no user to ask. Never edit the fixture. Write everything only to `<scratchpad>/kit-edit-reader-review/` (the session's scratchpad directory): the three readers' replies to `<name>-reactions.md`, the revised draft and the decision list to `<name>-revised.md`. If those files exist from an earlier run, overwrite them. End by adding a line to this skill's `RUNS.md`: the date, the fixture, what happened; the verdict is left blank for the author.
+If the request starts with `--test <name>`, the input is `fixtures/<name>.md` in this skill's folder. Its frontmatter holds `reader:` and optionally `also_for:` and `outline:`; the body is the draft. Run the review and the revision both, with no user to ask. Never edit the fixture. Write everything only to `<scratchpad>/edit-reader-review/` (the session's scratchpad directory): the three readers' replies to `<name>-reactions.md`, the revised draft and the decision list to `<name>-revised.md`. If those files exist from an earlier run, overwrite them. End by adding a line to this skill's `RUNS.md`: the date, the fixture, what happened; the verdict is left blank for the author.

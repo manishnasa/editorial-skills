@@ -165,10 +165,10 @@ def main():
         epilog="""
 Examples:
   # Create a new skill
-  python skill_uploader.py create --zip dist/kit-crisp.zip --title "Crisp"
+  python skill_uploader.py create --zip dist/edit-crisp.zip --title "Crisp"
 
   # Update an existing skill
-  python skill_uploader.py update --skill-id skill_01AbCdEf... --zip dist/kit-crisp.zip
+  python skill_uploader.py update --skill-id skill_01AbCdEf... --zip dist/edit-crisp.zip
 
   # List all custom skills
   python skill_uploader.py list --source custom

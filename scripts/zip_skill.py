@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Zip one skill folder for the claude.ai upload or the developer API.
 
-    python scripts/zip_skill.py kit-crisp            # -> dist/kit-crisp.zip
-    python scripts/zip_skill.py kit-crisp -o ~/Desktop
+    python scripts/zip_skill.py edit-crisp            # -> dist/edit-crisp.zip
+    python scripts/zip_skill.py edit-crisp -o ~/Desktop
 
 The zip holds <name>/SKILL.md and everything it references (references/,
 scripts/, assets/ ...). The testing files stay out: fixtures/ and RUNS.md,

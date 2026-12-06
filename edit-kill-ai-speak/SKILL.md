@@ -1,5 +1,5 @@
 ---
-name: kit-kill-ai-speak
+name: edit-kill-ai-speak
 description: Editing pass that removes AI-generated writing patterns from any content. Triggers on requests to "make it sound human," "remove AI speak," "make this less AI," "sound more natural," etc.
 ---
 
@@ -23,4 +23,4 @@ Flag AI patterns with specific suggestions. When suggesting fixes, push toward h
 Fixes change how a line reads, not what it says: no claim, example or number changes. Every line is in scope, including ones the writer clearly wrote by hand. A paragraph that passes is left alone; rewriting for its own sake is worse than no pass.
 
 ## Test mode
-If the arguments start with `--test`, the next word is the name of a file in this skill's `fixtures/` folder (without .md). The fixture's text is the content to audit. Run the pass above on it as usual, then write the result to `<scratchpad>/kit-kill-ai-speak/<fixture>.md` and nowhere else, and show it. The result has two parts: **Flags**, one per hit, with the pattern, the quoted line and the suggested fix; and **Revised**, the fixture with every suggested fix applied, so the before and after can be read side by side. End by adding a line to this skill's `RUNS.md`: the date, the fixture, and what happened (how many flags, which patterns, anything the patterns missed or caught wrongly). Leave the verdict blank for the author.
+If the arguments start with `--test`, the next word is the name of a file in this skill's `fixtures/` folder (without .md). The fixture's text is the content to audit. Run the pass above on it as usual, then write the result to `<scratchpad>/edit-kill-ai-speak/<fixture>.md` and nowhere else, and show it. The result has two parts: **Flags**, one per hit, with the pattern, the quoted line and the suggested fix; and **Revised**, the fixture with every suggested fix applied, so the before and after can be read side by side. End by adding a line to this skill's `RUNS.md`: the date, the fixture, and what happened (how many flags, which patterns, anything the patterns missed or caught wrongly). Leave the verdict blank for the author.

@@ -1,5 +1,5 @@
 ---
-name: kit-crisp
+name: edit-crisp
 description: Make a piece of text crisp. By default it tightens the text and keeps every detail and nuance; in rewrite mode it treats the text as direction and rewrites it freely so it reads natural, conversational and direct. Triggers on "crisp", "make this concise", "tighten this", "shorten this", "make this crisper"; rewrite mode on "crisp rewrite", "rewrite this", "improve my phrasing", "phrase this better", "say this better".
 ---
 
@@ -32,4 +32,4 @@ Be crisp. Do what's asked, nothing more. No walls of text, and don't explain you
 
 ## Test mode
 
-If the arguments start with `--test`, the next word is the name of a file in this skill's `fixtures/` folder (without .md), and an optional `rewrite` after it picks rewrite mode; otherwise the mode is tighten. The fixture's text is the target. Write the result to `<scratchpad>/kit-crisp/<fixture>-<mode>.md` (mode is tighten or rewrite) and nowhere else, then show it. In rewrite mode there's nothing known about the user, so any gap gets a [bracketed placeholder]. End by adding a line to this skill's `RUNS.md`: the date, the fixture and mode, and what happened. Leave the verdict blank for the author.
+If the arguments start with `--test`, the next word is the name of a file in this skill's `fixtures/` folder (without .md), and an optional `rewrite` after it picks rewrite mode; otherwise the mode is tighten. The fixture's text is the target. Write the result to `<scratchpad>/edit-crisp/<fixture>-<mode>.md` (mode is tighten or rewrite) and nowhere else, then show it. In rewrite mode there's nothing known about the user, so any gap gets a [bracketed placeholder]. End by adding a line to this skill's `RUNS.md`: the date, the fixture and mode, and what happened. Leave the verdict blank for the author.
