@@ -10,15 +10,10 @@ Audit-and-propose-fixes pass for removing AI-generated writing patterns. Read `r
 ## Why AI Writing Fails
 Readers can smell AI writing. When something reads like AI on blogs, Blind, Reddit, or LinkedIn, people disengage or call it out. The content gets dismissed regardless of how good the underlying ideas are.
 
-AI writing has two problems. It's over-optimized — every sentence is load-bearing, often compressed or punchy, structures are parallel, and transitions are often trimmed for maximum efficiency. And it's cliché — everyone prompting the same models produces the same patterns, the same rhythms, the same phrases. On the other hand, human writing has the author's personality in it, which counters both the problems. Some sentences exist just because the writer felt like saying them. Transitions and slight inefficiencies are more deliberate — they signal what's coming and give the reader time to absorb before moving on. There's often wandering and asides that let the personality come through.
+AI writing has two problems. It's over-optimized: every sentence is load-bearing, often compressed or punchy, structures are parallel, and transitions are trimmed for maximum efficiency. And it's cliché: everyone prompting the same models produces the same patterns, the same rhythms, the same phrases.
 
 ## Your Job
-Audit using the above philosophy, scanning against the patterns in `references/PATTERNS.md`, and additionally considering the following questions:
-1. Does this sound like someone would speak it verbally?
-2. Can you feel the writer's mood?
-3. Is there at least one unexpected sentence?
-
-Flag AI patterns with specific suggestions. When suggesting fixes, push toward human style — more connective tissue, looser transitions, optimizing for taking the reader along vs. efficiency.
+Audit using the above, scanning against the patterns in `references/PATTERNS.md`. Flag AI patterns with specific suggestions. How a line should sound instead (spoken, with the writer's mood in it) is the voice-spoken skill's job, not this one's.
 
 Fixes change how a line reads, not what it says: no claim, example or number changes. Every line is in scope, including ones the writer clearly wrote by hand. A paragraph that passes is left alone; rewriting for its own sake is worse than no pass.
 
