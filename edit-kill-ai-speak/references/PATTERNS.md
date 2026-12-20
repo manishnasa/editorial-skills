@@ -172,3 +172,39 @@ Giving advice and then backing away from it.
 - "This might not work for everyone"
 
 **Fix:** You gave the advice; stand behind it.
+
+---
+
+## 13. A Thing Doing What a Person Did
+
+A document, a number or an object takes the action a person took, so the person drops out of their own story. It varies the subject and reads as machine writing.
+
+**Kill patterns:**
+- "The first bonus went straight into the down payment."
+- "The budget spreadsheet decided we weren't going on holiday."
+- "The resignation letter did the talking."
+
+**Fix:** Ask who actually did it, and give it back to them.
+
+Thing: "The first bonus went straight into the down payment."
+Human: "I put the first bonus straight into the down payment."
+
+**Where it's fine:** the thing really did act ("The printer jammed an hour before the deadline"), or the swap is the joke and the reader can see it is.
+
+---
+
+## 14. Lines That Only Set Up
+
+A line whose only job is to point at what's coming, so the reader waits instead of getting something.
+
+**Kill patterns:**
+- "Things were about to get complicated."
+- "Nobody saw what was coming next."
+- "We thought we had all the time in the world."
+
+**Fix:** Cut it and start on what happens, or let something that happens do the pointing.
+
+Setup: "We thought we had all the time in the world."
+Human: "We booked the beach house for August and told everyone to keep the week free."
+
+**Where it's fine:** the setup lands on the very next line ("So, my brother-in-law. He'd brought a drone."), or it's how a person really starts a story.
